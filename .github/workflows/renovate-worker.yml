@@ -39,7 +39,7 @@ on:
         required: false
 
 env:
-  RENOVATE_VERSION: 44.253.4-full@sha256:01f1648a1342ae65c9dd95864e67631e428c356602a20fab0f5663592e7e3480
+  RENOVATE_VERSION: 45.61.2-full@sha256:b5e145107ab030148b9b3daf54b03ff04c3610a810bcec5d72a5241d0e79d0fe
 
 jobs:
   run:
